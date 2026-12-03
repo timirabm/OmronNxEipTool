@@ -1,0 +1,19 @@
+# .NET / Visual Studio
+bin/
+obj/
+publish/
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.cache
+*.log
+
+# Local runtime config
+config.json
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
